@@ -1,6 +1,14 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## [2.0.4] - 17.12.26
+### Changed
+- Move the repository to `BlameTheDNS/Zoraxy-Relay`. Store metadata, release download links (`.releaseurl`), dashboard links and the Go module path use the new address; GitHub keeps forwarding the old one.
+- Publish the connector image as `ghcr.io/blamethedns/zoraxy-relay-client`. Dashboard-generated Docker and Compose commands use the new image.
+- The plugin ID `com.miranoverhoef.zoraxy-relay` is unchanged, so existing installations update in place and keep their configuration and connector credentials.
+### Upgrade note
+- Existing connectors keep running on `ghcr.io/miranoverhoef/zoraxy-relay-client`, which stays at v2.0.3 and no longer receives updates. Change the `image:` of each connector to `ghcr.io/blamethedns/zoraxy-relay-client:latest` (the connector updater and its credentials keep working).
+
 ## [2.0.3] - 28.10.26
 ### Added
 - Collapse an entire tunnel from its name control while retaining connection state, service count, attention summary and actions in its compact header.

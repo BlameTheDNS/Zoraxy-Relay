@@ -7,8 +7,8 @@ import (
 	"strings"
 	"time"
 
+	"github.com/BlameTheDNS/Zoraxy-Relay/wire"
 	"github.com/hashicorp/yamux"
-	"github.com/MiranoVerhoef/Zoraxy-Relay/wire"
 )
 
 type controlServer struct {

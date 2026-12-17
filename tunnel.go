@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"github.com/hashicorp/yamux"
-	"github.com/MiranoVerhoef/Zoraxy-Relay/wire"
+	"github.com/BlameTheDNS/Zoraxy-Relay/wire"
 )
 
 var errTunnelOffline = errors.New("tunnel offline")

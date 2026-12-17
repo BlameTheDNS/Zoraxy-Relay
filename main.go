@@ -8,7 +8,7 @@ import (
 	"os"
 	"path/filepath"
 
-	zp "github.com/MiranoVerhoef/Zoraxy-Relay/zoraxy_plugin"
+	zp "github.com/BlameTheDNS/Zoraxy-Relay/zoraxy_plugin"
 )
 
 //go:embed web/* icon.png
@@ -22,7 +22,7 @@ const (
 const (
 	verMajor = 2
 	verMinor = 0
-	verPatch = 3
+	verPatch = 4
 )
 
 var pluginVersion = fmt.Sprintf("v%d.%d.%d", verMajor, verMinor, verPatch)
@@ -33,7 +33,7 @@ var pluginSpec = &zp.IntroSpect{
 	Author:        "Mirano Verhoef",
 	AuthorContact: "https://github.com/MiranoVerhoef",
 	Description:   "Secure self-hosted relay for Zoraxy with automated routing, redundant connectors, service health monitoring, and TLS controls.",
-	URL:           "https://github.com/MiranoVerhoef/Zoraxy-Relay",
+	URL:           "https://github.com/BlameTheDNS/Zoraxy-Relay",
 	Type:          zp.PluginType_Utilities,
 	VersionMajor:  verMajor,
 	VersionMinor:  verMinor,

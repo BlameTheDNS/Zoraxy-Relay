@@ -2,7 +2,7 @@
 
 Self-hosted reverse relay for Zoraxy with automated routing, redundant connectors, service health monitoring, activity history, and TLS controls.
 
-The plugin ID is `com.miranoverhoef.zoraxy-relay`, release binaries use `zoraxy-relay_*` and `zoraxy-relay-client_*`, and the connector image is `ghcr.io/miranoverhoef/zoraxy-relay-client`. Connector updater settings use `ZORAXY_RELAY_UPDATE_MODE`, `ZORAXY_RELAY_UPDATER_USER`, and `ZORAXY_RELAY_UPDATER_PASSWORD`.
+The plugin ID is `com.miranoverhoef.zoraxy-relay`, release binaries use `zoraxy-relay_*` and `zoraxy-relay-client_*`, and the connector image is `ghcr.io/blamethedns/zoraxy-relay-client`. Connector updater settings use `ZORAXY_RELAY_UPDATE_MODE`, `ZORAXY_RELAY_UPDATER_USER`, and `ZORAXY_RELAY_UPDATER_PASSWORD`.
 
 ## Highlights
 
@@ -11,7 +11,7 @@ The plugin ID is `com.miranoverhoef.zoraxy-relay`, release binaries use `zoraxy-
 - Per-connector telemetry and service health checks.
 - Persistent activity history.
 - Zoraxy route automation and optional ACME certificate requests.
-- Stable Docker client configuration using `ghcr.io/miranoverhoef/zoraxy-relay-client:latest`.
+- Stable Docker client configuration using `ghcr.io/blamethedns/zoraxy-relay-client:latest`.
 - Non-destructive connector enrollment: adding a connector does not rotate credentials already in use.
 - Optional automatic Docker client updates via a dedicated What's Up Docker (WUD) updater sidecar.
 - Authenticated dashboard **Update now** control for Automatic Docker connectors.

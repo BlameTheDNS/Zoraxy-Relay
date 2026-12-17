@@ -1,4 +1,4 @@
-module github.com/MiranoVerhoef/Zoraxy-Relay
+module github.com/BlameTheDNS/Zoraxy-Relay
 
 go 1.23.0
 
