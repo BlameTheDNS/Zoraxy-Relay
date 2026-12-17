@@ -8,7 +8,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/MiranoVerhoef/Zoraxy-Relay/wire"
+	"github.com/BlameTheDNS/Zoraxy-Relay/wire"
 )
 
 type serviceHealth struct {

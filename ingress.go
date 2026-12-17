@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"strings"
 	"sync"
-	"github.com/MiranoVerhoef/Zoraxy-Relay/wire"
+	"github.com/BlameTheDNS/Zoraxy-Relay/wire"
 )
 
 type ingressServer struct{store *Store;registry *sessionRegistry}

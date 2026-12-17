@@ -5,7 +5,7 @@ const { execFileSync } = require('node:child_process');
 
 const intro = JSON.parse(fs.readFileSync('.introspect', 'utf8'));
 const store = JSON.parse(fs.readFileSync('directories/index2.json', 'utf8'));
-const repo = 'https://github.com/MiranoVerhoef/Zoraxy-Relay';
+const repo = 'https://github.com/BlameTheDNS/Zoraxy-Relay';
 const version = `${intro.version_major}.${intro.version_minor}.${intro.version_patch}`;
 const tag = `v${version}`;
 const downloadBase = `${repo}/releases/latest/download`;
@@ -17,9 +17,9 @@ const entry = store[0];
 for (const key of Object.keys(intro)) {
   assert.deepEqual(entry.PluginIntroSpect[key], intro[key], `Store metadata: ${key}`);
 }
-assert.equal(entry.IconPath, `https://raw.githubusercontent.com/MiranoVerhoef/Zoraxy-Relay/refs/heads/main/icon.png?v=${version}`);
+assert.equal(entry.IconPath, `https://raw.githubusercontent.com/BlameTheDNS/Zoraxy-Relay/refs/heads/main/icon.png?v=${version}`);
 assert.equal(fs.readFileSync('.releaseurl', 'utf8').trim(), downloadBase);
-assert.match(fs.readFileSync('go.mod', 'utf8'), /^module github\.com\/MiranoVerhoef\/Zoraxy-Relay\r?\n/);
+assert.match(fs.readFileSync('go.mod', 'utf8'), /^module github\.com\/BlameTheDNS\/Zoraxy-Relay\r?\n/);
 
 const targets = ['linux_amd64', 'linux_arm64', 'linux_arm', 'darwin_amd64', 'darwin_arm64', 'windows_amd64', 'windows_arm64'];
 assert.deepEqual(Object.keys(entry.DownloadURLs).sort(), [...targets].sort());

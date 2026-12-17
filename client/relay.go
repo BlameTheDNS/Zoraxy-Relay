@@ -12,7 +12,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/MiranoVerhoef/Zoraxy-Relay/wire"
+	"github.com/BlameTheDNS/Zoraxy-Relay/wire"
 )
 
 func newUpstreamClient(skipTLSVerify bool) *http.Client {

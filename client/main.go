@@ -18,12 +18,12 @@ import (
 	"strings"
 	"time"
 
-	"github.com/MiranoVerhoef/Zoraxy-Relay/wire"
+	"github.com/BlameTheDNS/Zoraxy-Relay/wire"
 	"github.com/hashicorp/yamux"
 )
 
 const (
-	clientVersion      = "v2.0.3"
+	clientVersion      = "v2.0.4"
 	defaultControlPort = "9443"
 	dialTimeout        = 10 * time.Second
 	initialBackoff     = time.Second

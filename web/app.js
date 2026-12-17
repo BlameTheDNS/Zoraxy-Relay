@@ -1,7 +1,7 @@
 function applyTheme(){document.body.classList.toggle('darkTheme',localStorage.getItem('theme')==='dark')}
 applyTheme();window.addEventListener('storage',applyTheme)
 function apiBase(){let p=window.location.pathname.replace(/index\.html$/,'');const i=p.lastIndexOf('/ui/');if(i>=0)return p.slice(0,i+4)+'api/';if(!p.endsWith('/'))p+='/';return p+'api/'}
-const API=apiBase(),CSRF=document.querySelector('meta[name="zoraxy.csrf.Token"]').content,REPO='https://github.com/MiranoVerhoef/Zoraxy-Relay',IMAGE='ghcr.io/miranoverhoef/zoraxy-relay-client',CLIENT_IMAGE_TAG='latest'
+const API=apiBase(),CSRF=document.querySelector('meta[name="zoraxy.csrf.Token"]').content,REPO='https://github.com/BlameTheDNS/Zoraxy-Relay',IMAGE='ghcr.io/blamethedns/zoraxy-relay-client',CLIENT_IMAGE_TAG='latest'
 let STATUS={fingerprint:'',server_host:'',default_tag:'',version:'',control_port:9443,ingress_port:9080},TUNNELS=[],CLIENT_STATS={},svcTunnelId=null,svcServiceId=null,confirmCb=null,installTunnelId=null,installServiceId=null,currentPage=1,pageSize=10,OPEN_MENU=null
 const OPEN_TUNNELS=new Set()
 
